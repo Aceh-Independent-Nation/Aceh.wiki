@@ -1,0 +1,3 @@
+
+
+Description: Explore and purchase books that preserve Aceh’s heritage and fund humanitarian work.Purpose: Sell print books & eBooks to fund work.Content: Product grid, filters, author bio, reviews; eBook downloads; checkout donation upsell.Design: Trust badges; clean product cards; testimonials; policies in footer.AI Prompt: “Design a WooCommerce shop for books with clean product cards, secure checkout, and a donation add‑on at checkout.”WordPress Steps: Install WooCommerce; enable Stripe/PayPal; add products (print/eBook); add donation upsell; link back to Donate.Donate Link: https://www.aceh-gov.org/donate
