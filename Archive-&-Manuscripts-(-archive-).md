@@ -1,0 +1,3 @@
+
+
+Description: View royal manuscripts, decrees, and Qanun documents in digital preservation format.Purpose: Publish/secure royal decrees, Qanun, letters.Content: Scan viewer; translations; metadata (date, seal).Design: Library grid; PDF lightbox.AI Prompt: “Build a manuscript library with PDF viewers, metadata labels, and download buttons.”WordPress Steps: Use File/Embed blocks; NextGEN for scans; structured captions.Donate Link: https://www.aceh-gov.org/donate
