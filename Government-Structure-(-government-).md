@@ -1,0 +1,3 @@
+
+
+Description: Visualize Aceh’s traditional hierarchy and administrative leadership system.Purpose: Visual hierarchy: Sultan → Ulama Council → Sagoe Chiefs → Village Leaders.Content: Org chart; role descriptions; historical examples.Design: Interactive org chart; hover tooltips.AI Prompt: “Design an org chart page for Aceh’s governance with hover details and section links.”WordPress Steps: Use Org Chart block/plugin; cross‑link to Law & History.Donate Link: https://www.aceh-gov.org/donate
