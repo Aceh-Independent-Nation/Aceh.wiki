@@ -1,0 +1,3 @@
+5) History of the Aceh Sultanate (/history/)
+
+Description: Discover Aceh’s royal timeline, leaders, and historical alliances that shaped its sovereignty.Purpose: Timeline of rulers, eras, maps, diplomacy.Content: Chronology; portraits; map; feature stories; links to Treaties & Law.Design: Vertical timeline + image callouts; archive feel.AI Prompt: “Design an interactive history timeline with images and cross‑links to treaties and law.”WordPress Steps: Use Timeline block/plugin; media gallery; internal links.Donate Link: https://www.aceh-gov.org/donate
