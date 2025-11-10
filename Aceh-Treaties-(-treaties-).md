@@ -1,0 +1,3 @@
+
+
+Description: Display Aceh’s 40+ treaties proving international recognition of its sovereignty.Purpose: Prove sovereignty via 40+ treaties.Content: Searchable table (Year | Counterparty | Type | Location | Summary | View/Download); single treaty templates; scans; translations (MY/EN/AR/Jawi); citations.Design: Data table + document viewer; map of treaty locations.AI Prompt: “Build a searchable treaty index with document viewers and downloadable scans; include a world map of treaty partners.”WordPress Steps: Create page; add Table block; create children pages for treaties; embed PDFs; add anchors.Donate Link: https://www.aceh-gov.org/donate
