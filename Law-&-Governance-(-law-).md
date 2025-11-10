@@ -1,0 +1,2 @@
+
+Description: Access Aceh’s constitutional principles and legal heritage defined by the Qanun Meukuta Alam.Purpose: Qanun Meukuta Alam; ulama; adat integration.Content: Articles, translations, diagrams; downloads.Design: Tabs/accordion for sections; legal icons.AI Prompt: “Create a legal archive page with tabs for articles, diagrams, and multilingual downloads.”WordPress Steps: Use Tabs/Accordion blocks; upload PDFs; link to Government.Donate Link: https://www.aceh-gov.org/donate
