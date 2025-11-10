@@ -1,0 +1,3 @@
+
+
+Description: Celebrate Aceh’s arts, traditions, and resilience through stories, music, and visual culture.Purpose: Music, dance, poetry, architecture, crafts.Content: Essays; video embeds; photo galleries.Design: Immersive media sections; captioned galleries.AI Prompt: “Design a culture showcase with video hero, gallery grids, and story captions.”WordPress Steps: Use Gallery/Video blocks; link to Gallery & Hadih Maja.Donate Link: https://www.aceh-gov.org/donate
