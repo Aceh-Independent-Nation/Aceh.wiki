@@ -1,0 +1,3 @@
+
+
+Description: A community-powered gallery capturing Aceh’s people, landscapes, and spirit.Purpose: Community photo/video submissions (moderated).Content: Upload form (Name optional, Location, Description, File, Consent); grid gallery; report/takedown link.Design: Masonry grid; submission card at top.AI Prompt: “Create a community gallery with a submission form and moderation workflow.”WordPress Steps: WPForms (file upload) or User Submitted Posts; Envira/NextGEN for display; moderation on.Donate Link: https://www.aceh-gov.org/donate
