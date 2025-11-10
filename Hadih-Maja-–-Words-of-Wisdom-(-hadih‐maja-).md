@@ -1,0 +1,2 @@
+
+Description: Explore Acehnese oral wisdom, timeless sayings, and cultural expressions.Purpose: Preserve proverbs; oral history.Content: Text/audio submissions; curated list; tags.Design: Quote cards; audio play buttons.AI Prompt: “Design a proverb archive with submission form (text/audio) and tag filters.”WordPress Steps: WPForms (text/audio); custom post type or simple posts with tag taxonomy.Donate Link: https://www.aceh-gov.org/donate
